@@ -1,0 +1,6 @@
+﻿GET https://localhost:7167/genres
+
+
+###
+GET https://localhost:7167/genres/3
+

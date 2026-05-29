@@ -1,0 +1,36 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+
+GET https://localhost:7167/games
+
+###
+GET https://localhost:7167/games/3
+
+
+###
+POST https://localhost:7167/games
+Content-type: application/json
+
+{
+  "name": "GTA VI",
+  "genreId": 5,
+  "price": 99.99,
+  "releaseDate": "2027-12-01"
+}
+
+
+###
+PUT https://localhost:7167/games/3
+Content-Type: application/json
+
+{
+  "name": "Batman II",
+  "genreId": 3,
+  "price": 19.99,
+  "releaseDate": "2000-04-03"
+}
+
+
+###
+DELETE https://localhost:7167/games/2
+
+
